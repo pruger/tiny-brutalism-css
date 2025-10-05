@@ -80,6 +80,15 @@ button:hover, .button:hover {
     box-shadow: 6px 6px 0 #000;
 }
 
+button:disabled, button:disabled {
+    background-color:  #e0e0e0;
+}
+
+button:disabled:hover, button:disabled:hover {
+    box-shadow: 4px 4px 0 #000;
+    cursor: unset;
+}
+
 /* Forms */
 input, textarea, select {
     width: 100%;
